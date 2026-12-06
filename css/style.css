@@ -150,6 +150,7 @@ button{font-family:inherit;color:inherit}
 .quiz-opts{display:grid;grid-template-columns:repeat(3,1fr);gap:.5em}
 .q-opt{min-height:44px;padding:.5em .7em;border-radius:.7em;border:2px solid var(--wood);background:var(--paper);cursor:pointer;text-align:left;line-height:1.45;font-size:.96em;transition:background .15s}
 .q-opt:hover:not(:disabled){background:#f6d8de}
+.q-opt.sel{background:#f6d8de;border-color:var(--red);box-shadow:0 0 0 2px var(--red) inset}
 .q-opt.right{background:#d8ecd6;border-color:#4d8a4f}
 .q-opt.wrong{background:#f6d4d0;border-color:var(--red)}
 .q-opt:disabled{cursor:default}
