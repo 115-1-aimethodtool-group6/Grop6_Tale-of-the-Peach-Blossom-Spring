@@ -1,0 +1,719 @@
+[
+  {
+    "original": "遊戲當前素材包/BGM.mp3",
+    "path": "assets/audio/bgm.mp3",
+    "bytes": 5340110
+  },
+  {
+    "original": "遊戲當前素材包/立繪與背景/分支B_背景.png",
+    "path": "assets/backgrounds/ending_b.png",
+    "bytes": 3010793,
+    "width": 1672,
+    "height": 941,
+    "mode": "RGB",
+    "alpha": false
+  },
+  {
+    "original": "遊戲當前素材包/立繪與背景/分支A＿背景1.png",
+    "path": "assets/backgrounds/ending_a_1.png",
+    "bytes": 3164306,
+    "width": 1672,
+    "height": 941,
+    "mode": "RGB",
+    "alpha": false
+  },
+  {
+    "original": "遊戲當前素材包/立繪與背景/節點3_立繪＿老人＿驚訝.png",
+    "path": "assets/characters/node3_elder_surprised.png",
+    "bytes": 1104652,
+    "width": 760,
+    "height": 887,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/立繪與背景/節點2＿背景1.png",
+    "path": "assets/backgrounds/node2_1.png",
+    "bytes": 3406795,
+    "width": 1672,
+    "height": 941,
+    "mode": "RGB",
+    "alpha": false
+  },
+  {
+    "original": "遊戲當前素材包/立繪與背景/節點5_立繪＿老人.png",
+    "path": "assets/characters/node5_elder.png",
+    "bytes": 2088894,
+    "width": 1312,
+    "height": 1199,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/立繪與背景/節點4＿立繪＿老人.png",
+    "path": "assets/characters/node4_elder.png",
+    "bytes": 1729998,
+    "width": 1122,
+    "height": 1402,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/立繪與背景/節點4＿立繪＿漁人.png",
+    "path": "assets/characters/node4_fisherman.png",
+    "bytes": 2550357,
+    "width": 1199,
+    "height": 1312,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/立繪與背景/節點4_背景.png",
+    "path": "assets/backgrounds/node4.png",
+    "bytes": 3181686,
+    "width": 1672,
+    "height": 941,
+    "mode": "RGB",
+    "alpha": false
+  },
+  {
+    "original": "遊戲當前素材包/立繪與背景/節點2＿背景2.png",
+    "path": "assets/backgrounds/node2_2.png",
+    "bytes": 3494007,
+    "width": 1671,
+    "height": 941,
+    "mode": "RGB",
+    "alpha": false
+  },
+  {
+    "original": "遊戲當前素材包/立繪與背景/節點2＿立繪＿漁夫.png",
+    "path": "assets/characters/node2_fisherman.png",
+    "bytes": 1338773,
+    "width": 1199,
+    "height": 1312,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/立繪與背景/節點2_背景3.png",
+    "path": "assets/backgrounds/node2_3.png",
+    "bytes": 2800140,
+    "width": 1672,
+    "height": 941,
+    "mode": "RGB",
+    "alpha": false
+  },
+  {
+    "original": "遊戲當前素材包/立繪與背景/節點2_背景4.png",
+    "path": "assets/backgrounds/node2_4.png",
+    "bytes": 3806381,
+    "width": 1672,
+    "height": 941,
+    "mode": "RGB",
+    "alpha": false
+  },
+  {
+    "original": "遊戲當前素材包/立繪與背景/分支A_漁人立繪.png",
+    "path": "assets/characters/ending_a_fisherman.png",
+    "bytes": 2821584,
+    "width": 1219,
+    "height": 1290,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/立繪與背景/分支A_背景2.png",
+    "path": "assets/backgrounds/ending_a_2.png",
+    "bytes": 2851829,
+    "width": 1672,
+    "height": 941,
+    "mode": "RGB",
+    "alpha": false
+  },
+  {
+    "original": "遊戲當前素材包/立繪與背景/節點0_立繪＿漁夫.png",
+    "path": "assets/characters/node0_fisherman.png",
+    "bytes": 2234707,
+    "width": 1672,
+    "height": 941,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/立繪與背景/節點1＿立繪＿漁夫.png",
+    "path": "assets/characters/node1_fisherman.png",
+    "bytes": 2127835,
+    "width": 1672,
+    "height": 941,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/立繪與背景/分支A_太守.png",
+    "path": "assets/characters/ending_a_governor.png",
+    "bytes": 2386925,
+    "width": 1312,
+    "height": 1199,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/立繪與背景/節點3_立繪＿漁人驚訝.png",
+    "path": "assets/characters/node3_fisherman.png",
+    "bytes": 2257764,
+    "width": 1199,
+    "height": 1312,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/立繪與背景/節點5＿背景2.png",
+    "path": "assets/backgrounds/node5_2.png",
+    "bytes": 3087930,
+    "width": 1672,
+    "height": 941,
+    "mode": "RGB",
+    "alpha": false
+  },
+  {
+    "original": "遊戲當前素材包/立繪與背景/分支C_立繪＿老人.png",
+    "path": "assets/characters/ending_c_elder.png",
+    "bytes": 2151318,
+    "width": 1312,
+    "height": 1199,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/立繪與背景/分支C_立繪＿小孩.png",
+    "path": "assets/characters/ending_c_child.png",
+    "bytes": 2011901,
+    "width": 1199,
+    "height": 1312,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/立繪與背景/分支Ｃ＿背景.png",
+    "path": "assets/backgrounds/ending_c.png",
+    "bytes": 3310775,
+    "width": 1672,
+    "height": 941,
+    "mode": "RGB",
+    "alpha": false
+  },
+  {
+    "original": "遊戲當前素材包/立繪與背景/分支C_立繪＿漁人.png",
+    "path": "assets/characters/ending_c_fisherman.png",
+    "bytes": 2461671,
+    "width": 1312,
+    "height": 1199,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/立繪與背景/節點5＿背景1.png",
+    "path": "assets/backgrounds/node5_1.png",
+    "bytes": 3180153,
+    "width": 1672,
+    "height": 941,
+    "mode": "RGB",
+    "alpha": false
+  },
+  {
+    "original": "遊戲當前素材包/立繪與背景/節點1_背景.png",
+    "path": "assets/backgrounds/node1.png",
+    "bytes": 4314568,
+    "width": 1672,
+    "height": 941,
+    "mode": "RGB",
+    "alpha": false
+  },
+  {
+    "original": "遊戲當前素材包/立繪與背景/節點3_立繪＿老人＿歡迎.png",
+    "path": "assets/characters/node3_elder_welcome.png",
+    "bytes": 1208263,
+    "width": 1014,
+    "height": 887,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/立繪與背景/節點0_背景圖.png",
+    "path": "assets/backgrounds/node0.png",
+    "bytes": 3517985,
+    "width": 1672,
+    "height": 941,
+    "mode": "RGB",
+    "alpha": false
+  },
+  {
+    "original": "遊戲當前素材包/立繪與背景/節點0_遊戲參考圖.png",
+    "path": "assets/reference/fishing_reference.png",
+    "bytes": 3446478,
+    "width": 1672,
+    "height": 941,
+    "mode": "RGB",
+    "alpha": false
+  },
+  {
+    "original": "遊戲當前素材包/立繪與背景/分支B_立繪＿漁人.png",
+    "path": "assets/characters/ending_b_fisherman.png",
+    "bytes": 2136170,
+    "width": 1774,
+    "height": 887,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/立繪與背景/節點3_背景.png",
+    "path": "assets/backgrounds/node3.png",
+    "bytes": 3970555,
+    "width": 1672,
+    "height": 941,
+    "mode": "RGB",
+    "alpha": false
+  },
+  {
+    "original": "遊戲當前素材包/立繪與背景/節點5＿漁人.png",
+    "path": "assets/characters/node5_fisherman.png",
+    "bytes": 1774339,
+    "width": 1672,
+    "height": 941,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/桃花源記＿節點二遊戲素材/README.md",
+    "path": "assets/minigames/cave/README.md",
+    "bytes": 1751
+  },
+  {
+    "original": "遊戲當前素材包/節點0遊戲素材/README.md",
+    "path": "assets/minigames/fishing/README.md",
+    "bytes": 1713
+  },
+  {
+    "original": "遊戲當前素材包/立繪與背景/節點4＿小遊戲素材/漢朝卷軸.png",
+    "path": "assets/minigames/dynasty/han.png",
+    "bytes": 2329164,
+    "width": 1983,
+    "height": 793,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/立繪與背景/節點4＿小遊戲素材/魏朝卷軸.png",
+    "path": "assets/minigames/dynasty/wei.png",
+    "bytes": 2342219,
+    "width": 1983,
+    "height": 793,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/立繪與背景/節點4＿小遊戲素材/晉朝卷軸.png",
+    "path": "assets/minigames/dynasty/jin.png",
+    "bytes": 2370668,
+    "width": 1983,
+    "height": 793,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/立繪與背景/節點4＿小遊戲素材/秦朝卷軸.png",
+    "path": "assets/minigames/dynasty/qin.png",
+    "bytes": 2295979,
+    "width": 1983,
+    "height": 793,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/立繪與背景/節點4＿小遊戲素材/節點四＿小遊戲＿背景.png",
+    "path": "assets/minigames/dynasty/background.png",
+    "bytes": 3839117,
+    "width": 1672,
+    "height": 941,
+    "mode": "RGB",
+    "alpha": false
+  },
+  {
+    "original": "遊戲當前素材包/桃花源記＿節點二遊戲素材/01_character/idle.png",
+    "path": "assets/minigames/cave/01_character/idle.png",
+    "bytes": 112715,
+    "width": 400,
+    "height": 416,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/桃花源記＿節點二遊戲素材/01_character/crouch_01.png",
+    "path": "assets/minigames/cave/01_character/crouch_01.png",
+    "bytes": 77777,
+    "width": 400,
+    "height": 416,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/桃花源記＿節點二遊戲素材/01_character/crouch_02.png",
+    "path": "assets/minigames/cave/01_character/crouch_02.png",
+    "bytes": 70287,
+    "width": 400,
+    "height": 416,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/桃花源記＿節點二遊戲素材/01_character/hit.png",
+    "path": "assets/minigames/cave/01_character/hit.png",
+    "bytes": 97826,
+    "width": 400,
+    "height": 416,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/桃花源記＿節點二遊戲素材/01_character/run_04.png",
+    "path": "assets/minigames/cave/01_character/run_04.png",
+    "bytes": 107276,
+    "width": 400,
+    "height": 416,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/桃花源記＿節點二遊戲素材/01_character/jump_02.png",
+    "path": "assets/minigames/cave/01_character/jump_02.png",
+    "bytes": 81079,
+    "width": 400,
+    "height": 416,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/桃花源記＿節點二遊戲素材/01_character/defeat.png",
+    "path": "assets/minigames/cave/01_character/defeat.png",
+    "bytes": 70146,
+    "width": 400,
+    "height": 416,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/桃花源記＿節點二遊戲素材/01_character/jump_01.png",
+    "path": "assets/minigames/cave/01_character/jump_01.png",
+    "bytes": 73269,
+    "width": 400,
+    "height": 416,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/桃花源記＿節點二遊戲素材/01_character/run_02.png",
+    "path": "assets/minigames/cave/01_character/run_02.png",
+    "bytes": 115417,
+    "width": 400,
+    "height": 416,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/桃花源記＿節點二遊戲素材/01_character/run_03.png",
+    "path": "assets/minigames/cave/01_character/run_03.png",
+    "bytes": 100229,
+    "width": 400,
+    "height": 416,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/桃花源記＿節點二遊戲素材/01_character/run_01.png",
+    "path": "assets/minigames/cave/01_character/run_01.png",
+    "bytes": 114520,
+    "width": 400,
+    "height": 416,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/桃花源記＿節點二遊戲素材/02_scene/cave_exit.png",
+    "path": "assets/minigames/cave/02_scene/cave_exit.png",
+    "bytes": 209914,
+    "width": 543,
+    "height": 343,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/桃花源記＿節點二遊戲素材/02_scene/cave_background.png",
+    "path": "assets/minigames/cave/02_scene/cave_background.png",
+    "bytes": 422687,
+    "width": 1532,
+    "height": 343,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/桃花源記＿節點二遊戲素材/02_scene/cave_ceiling.png",
+    "path": "assets/minigames/cave/02_scene/cave_ceiling.png",
+    "bytes": 213914,
+    "width": 2121,
+    "height": 155,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/桃花源記＿節點二遊戲素材/02_scene/cave_ground.png",
+    "path": "assets/minigames/cave/02_scene/cave_ground.png",
+    "bytes": 217171,
+    "width": 2122,
+    "height": 96,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/桃花源記＿節點二遊戲素材/04_ui/heart_full.png",
+    "path": "assets/minigames/cave/04_ui/heart_full.png",
+    "bytes": 46781,
+    "width": 248,
+    "height": 216,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/桃花源記＿節點二遊戲素材/04_ui/hint_crouch_down.png",
+    "path": "assets/minigames/cave/04_ui/hint_crouch_down.png",
+    "bytes": 191976,
+    "width": 531,
+    "height": 281,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/桃花源記＿節點二遊戲素材/04_ui/clear_banner.png",
+    "path": "assets/minigames/cave/04_ui/clear_banner.png",
+    "bytes": 592299,
+    "width": 1586,
+    "height": 299,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/桃花源記＿節點二遊戲素材/04_ui/heart_empty.png",
+    "path": "assets/minigames/cave/04_ui/heart_empty.png",
+    "bytes": 41001,
+    "width": 247,
+    "height": 216,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/桃花源記＿節點二遊戲素材/04_ui/hint_jump_space.png",
+    "path": "assets/minigames/cave/04_ui/hint_jump_space.png",
+    "bytes": 184846,
+    "width": 520,
+    "height": 299,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/桃花源記＿節點二遊戲素材/04_ui/button_restart.png",
+    "path": "assets/minigames/cave/04_ui/button_restart.png",
+    "bytes": 109749,
+    "width": 401,
+    "height": 230,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/桃花源記＿節點二遊戲素材/04_ui/button_start.png",
+    "path": "assets/minigames/cave/04_ui/button_start.png",
+    "bytes": 106383,
+    "width": 398,
+    "height": 229,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/桃花源記＿節點二遊戲素材/03_obstacles/stalactite_01.png",
+    "path": "assets/minigames/cave/03_obstacles/stalactite_01.png",
+    "bytes": 83797,
+    "width": 411,
+    "height": 429,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/桃花源記＿節點二遊戲素材/03_obstacles/stalactite_02.png",
+    "path": "assets/minigames/cave/03_obstacles/stalactite_02.png",
+    "bytes": 81977,
+    "width": 403,
+    "height": 405,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/桃花源記＿節點二遊戲素材/03_obstacles/stalactite_03.png",
+    "path": "assets/minigames/cave/03_obstacles/stalactite_03.png",
+    "bytes": 59043,
+    "width": 321,
+    "height": 361,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/桃花源記＿節點二遊戲素材/03_obstacles/ground_rock_01.png",
+    "path": "assets/minigames/cave/03_obstacles/ground_rock_01.png",
+    "bytes": 28307,
+    "width": 312,
+    "height": 138,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/桃花源記＿節點二遊戲素材/03_obstacles/ground_rock_03.png",
+    "path": "assets/minigames/cave/03_obstacles/ground_rock_03.png",
+    "bytes": 76888,
+    "width": 423,
+    "height": 298,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/桃花源記＿節點二遊戲素材/03_obstacles/ground_rock_02.png",
+    "path": "assets/minigames/cave/03_obstacles/ground_rock_02.png",
+    "bytes": 52710,
+    "width": 420,
+    "height": 195,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/節點0遊戲素材/objects/fishing_net.png",
+    "path": "assets/minigames/fishing/objects/fishing_net.png",
+    "bytes": 931718,
+    "width": 650,
+    "height": 612,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/節點0遊戲素材/objects/fish_03.png",
+    "path": "assets/minigames/fishing/objects/fish_03.png",
+    "bytes": 65028,
+    "width": 391,
+    "height": 211,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/節點0遊戲素材/objects/fish_02.png",
+    "path": "assets/minigames/fishing/objects/fish_02.png",
+    "bytes": 71242,
+    "width": 390,
+    "height": 211,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/節點0遊戲素材/objects/fish_01.png",
+    "path": "assets/minigames/fishing/objects/fish_01.png",
+    "bytes": 63025,
+    "width": 390,
+    "height": 212,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/節點0遊戲素材/objects/petal_02.png",
+    "path": "assets/minigames/fishing/objects/petal_02.png",
+    "bytes": 26767,
+    "width": 180,
+    "height": 111,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/節點0遊戲素材/objects/petal_03.png",
+    "path": "assets/minigames/fishing/objects/petal_03.png",
+    "bytes": 36294,
+    "width": 180,
+    "height": 158,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/節點0遊戲素材/objects/petal_01.png",
+    "path": "assets/minigames/fishing/objects/petal_01.png",
+    "bytes": 45717,
+    "width": 180,
+    "height": 178,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/節點0遊戲素材/backgrounds/peach_blossom_forest.png",
+    "path": "assets/minigames/fishing/backgrounds/peach_blossom_forest.png",
+    "bytes": 3082457,
+    "width": 1672,
+    "height": 941,
+    "mode": "RGB",
+    "alpha": false
+  },
+  {
+    "original": "遊戲當前素材包/節點0遊戲素材/backgrounds/river_loop.png",
+    "path": "assets/minigames/fishing/backgrounds/river_loop.png",
+    "bytes": 2550302,
+    "width": 1672,
+    "height": 831,
+    "mode": "RGB",
+    "alpha": false
+  },
+  {
+    "original": "遊戲當前素材包/節點0遊戲素材/characters/fisherman_boat.png",
+    "path": "assets/minigames/fishing/characters/fisherman_boat.png",
+    "bytes": 678302,
+    "width": 667,
+    "height": 900,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/節點0遊戲素材/effects/ripple_02.png",
+    "path": "assets/minigames/fishing/effects/ripple_02.png",
+    "bytes": 30440,
+    "width": 168,
+    "height": 111,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/節點0遊戲素材/effects/ripple_01.png",
+    "path": "assets/minigames/fishing/effects/ripple_01.png",
+    "bytes": 29999,
+    "width": 157,
+    "height": 119,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/節點0遊戲素材/effects/splash_01.png",
+    "path": "assets/minigames/fishing/effects/splash_01.png",
+    "bytes": 38673,
+    "width": 177,
+    "height": 154,
+    "mode": "RGBA",
+    "alpha": true
+  },
+  {
+    "original": "遊戲當前素材包/節點0遊戲素材/effects/splash_02.png",
+    "path": "assets/minigames/fishing/effects/splash_02.png",
+    "bytes": 34707,
+    "width": 171,
+    "height": 132,
+    "mode": "RGBA",
+    "alpha": true
+  }
+]
